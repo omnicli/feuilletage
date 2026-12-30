@@ -295,7 +295,7 @@ jobs:
           ./scripts/wait-for-published-versions.sh
 
       - name: Create or update release PR
-        uses: release-plz/action@b8d6b54b02889ff2ae2bb82e8b57c3a8fc1683a5 # v0.5.139
+        uses: release-plz/action@657f8e1af14ddd2a742c9aa156dcf4074329f273 # v0.5.150
         with:
           command: release-pr
           version: 0.3.159
